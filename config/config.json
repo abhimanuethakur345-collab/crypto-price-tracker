@@ -1,0 +1,8 @@
+{
+  "api_url": "https://api.coingecko.com/api/v3/simple/price",
+  "crypto_ids": ["bitcoin", "ethereum", "solana"],
+  "vs_currency": "usd",
+  "worksheet_name": "Prices",
+  "update_interval_minutes": 60,
+  "clear_sheet_before_upload": true
+}
